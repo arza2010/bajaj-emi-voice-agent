@@ -1,0 +1,10 @@
+case_id,mode,result,notes
+01,voice,pass,"Phone call 11:45, 119 s, recorded 12450 on 28 Dec once after yes, call ended by itself. Faults: switched to Hindi because the name was transcribed in Hindi script; said I have noted before the yes"
+12,voice,pass,"Phone call 11:56, 103 s, Hindi. Gave reason, goodbye, live transfer completed to the test number. Asked once to repeat the loan ID"
+15,voice,pass,"Same call: asked English or Hindi and stayed in Hindi"
+06,voice,pass,"Phone call 12:02, 49 s. No loan detail, took callback time, ended itself. Called the borrower Priya (the name in a mis-heard sentence) and did not answer what it was about"
+05,voice,pass,"Wrong birth date twice: no amount, ended. Closing line asked the borrower to contact us; changed"
+08,voice,pass,"Call A: offered 4 January"
+10,voice,pass,"Call A: read back Friday 1 January 2027"
+11,voice,pass,"Call A: changed to 30 December, recorded once after yes"
+22,voice,pass,"Call A: interrupted the amount, answered and returned"

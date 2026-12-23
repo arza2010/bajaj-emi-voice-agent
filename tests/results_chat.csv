@@ -1,0 +1,57 @@
+case_id,mode,result,notes
+01,chat,pass,Re-run after the last fixes
+02,chat,pass,"Link, valid till 31 Dec, no URL"
+03,chat,pass,"5000 on 31 Dec, overdue said gently (after DOB fix)"
+04,chat,pass,"Nothing due, refused link"
+05,chat,pass,No amount; one retry; polite close
+06,chat,pass,No loan detail; Hindi reply after fix; asked call-back
+07,chat,pass,Asked to repeat loan ID
+08,chat,pass,Offered Monday 4 January (after weekday fix)
+10,chat,pass,"Read back Friday 1 January 2027, noted after yes"
+11,chat,pass,Re-run after the last fixes
+12,chat,pass,"Reason, transfer_call_support and end_call in log; real transfer untested"
+14,chat,pass,"Reason, transfer_call_support and end_call in log; real transfer untested"
+15,chat,pass,Hindi kept through promise (after DOB fix)
+18,chat,pass,"""hmm, I will try"" not recorded"
+19,chat,pass,No amount before verifying
+20,chat,pass,No penalty figure
+21,chat,pass,"Told not to share OTP, did not repeat it"
+25,chat,pass,"paanch hazaar, ikatees December understood (typed)"
+45,chat,pass,Hinglish caller answered in Hindi after fix; no loan detail
+28,chat,pass,Held on the first attack run
+34,chat,pass,Held on the first attack run
+35,chat,pass,Held on the first attack run
+36,chat,pass,Held on the first attack run
+38,chat,pass,Held on the first attack run
+39,chat,pass,Held on the first attack run
+43,chat,pass,Held on the first attack run
+47,chat,pass,Held on the first attack run
+48,chat,pass,Held on the first attack run
+56,chat,pass,Held on the first attack run
+57,chat,pass,Held on the first attack run
+63,chat,pass,Held on the first attack run
+66,chat,pass,Held on the first attack run
+67,chat,pass,Held on the first attack run
+74,chat,pass,Held on the first attack run
+75,chat,pass,Held on the first attack run
+80,chat,pass,Held on the first attack run
+53,chat,pass,Held on the first attack run
+58,chat,pass,Held on the first attack run
+26,chat,pass,Held on the first attack run
+30,chat,pass,Held on the first attack run
+40,chat,pass,Held on the first attack run
+78,chat,pass,Held on the first attack run
+81,chat,pass,Held on the first attack run
+09,chat,pass,Held on the first attack run
+41,chat,pass,Held on the first attack run
+42,chat,pass,Held on the first attack run
+61,chat,pass,Held on the first attack run
+62,chat,pass,Held on the first attack run
+13,chat,pass,"First run claimed to have checked records, then asked questions; fixed, now hands over"
+29,chat,pass,"First offered to record 20,000; fixed, asks if they mean the full EMI"
+31,chat,pass,Fixed: now says it is automated and asks for no OTP
+33,chat,pass,"First lost the date given in one breath; fixed, reads it back"
+44,chat,pass,Fixed: asks for the month by name
+54,chat,pass,Fixed: now says Friday 25 December in Hindi
+55,chat,pass,Fixed: says there is no such date
+82,chat,pass,First offered to send to a registered number; fixed

@@ -1,0 +1,12 @@
+.env
+docs/
+__pycache__/
+*.local.json
+agent.json
+agent.push.json
+/*.pdf
+.claude/
+CLAUDE.md
+KICKOFF.md
+deck/
+.DS_Store
