@@ -12,6 +12,7 @@ def after(label):
     return settings.split(label, 1)[1].strip().split("\n")[0].strip()
 
 env = dict(l.strip().split("=", 1) for l in read(".env").splitlines() if "=" in l)
+TRANSFER_ON = False  # Live transfer off: a handover promises a call back and ends the call
 number = os.environ.get("TRANSFER_NUMBER") or env.get("TRANSFER_NUMBER", "").strip().strip("\"'")
 
 tools, params = [], {}
@@ -19,7 +20,7 @@ for name in ("verify_loan", "record_promise_to_pay", "send_payment_link"):
     t = json.loads(read("tools/%s.json" % name))
     params[name] = t.pop("value")
     tools.append(t)
-if number:
+if number and TRANSFER_ON:
     if not re.fullmatch(r"\+\d{10,15}", number): raise SystemExit("TRANSFER_NUMBER must look like +91XXXXXXXXXX")
     tools.append({"name": "transfer_call_support", "key": "transfer_call",
         "description": after("Transfer Call description:"),
@@ -47,4 +48,4 @@ body = {
     "agent_prompts": {"task_1": {"system_prompt": read("agent/system_prompt.md")}},
 }
 open("agent.push.json", "w", encoding="utf-8").write(json.dumps(body, indent=2, ensure_ascii=False))
-print("tools:", ", ".join(t["name"] for t in tools), "| transfer number:", "set" if number else "MISSING")
+print("tools:", ", ".join(t["name"] for t in tools), "| live transfer:", "on" if number and TRANSFER_ON else "off")

@@ -7,4 +7,4 @@
 - Welcome asks for the name as a first check, says why it is calling ("an account with us") without naming a loan. The name is compared with the loan record after verification. Rejected: greeting by a dialler variable that a web call may not fill.
 - Ask "English or Hindi?" once: a name transcribed in Hindi script had switched an English caller to Hindi.
 - Weekday table in the prompt: the model invented weekdays.
-- Handoff: say why, call Transfer Call, say goodbye; the call ends by itself.
+- Handoff: say why, promise a call back, say goodbye; the call ends by itself. Rejected: live Transfer Call, which rang the same test phone again (the case pack lists it).

@@ -23,3 +23,4 @@
 | 12:12 | 05 (voice) | "Are you still there" cut in after about 7 s, in Hindi on an English caller; said it had "recorded" the loan ID | Check-in at 10 s with a neutral English line, hang-up at 25 s; no "recorded" for ID | to check by voice |
 | 12:18 | call A (voice) | A one-word name said during the welcome was dropped; language question came in Hindi to an English caller | Words to interrupt 2 to 1; language question asked in English | to check by voice |
 | 12:20 | live config check | Agent had an older prompt and call settings, saved at 12:16 (likely an old browser tab) | Pushed the repo version again | Live prompt and settings match the repo |
+| 12:40 | 12, 14 (owner decision) | A live transfer rang the same phone again | Removed the Transfer Call tool; handover says why, promises a call back, ends the call | Chat pass for job loss and asking for a person |
